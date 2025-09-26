@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<header><h1>Register</h1></header>
+
+<form method="POST" action="register.php">
+    <label for="username">Username:</label>
+    <input type="text" name="username" required><br>
+
+    <label for="password">Password:</label>
+    <input type="password" name="password" required><br>
+  
+    <label for="confirm_password">Confirm Password:</label>
+    <input type="password" name="confirm_password" required><br>
+
+    <label for="password">First Name:</label>
+    <input type="password" name="First" required><br>
+
+    <label for="password">Last Name:</label>
+    <input type="password" name="Last" required><br>
+
+    <label for="username">Address Line 1:</label>
+    <input type="text" name="Address1" required><br>
+
+    <label for="username">Address Line 2:</label>
+    <input type="text" name="Address2" required><br>
+
+    <label for="phone">City:</label>
+    <input type="text" name="City" required><br>
+
+    <label for="phone">Telephone:</label>
+    <input type="text" name="phone" pattern="\d{10}" required><br>
+
+    <label for="phone">Phone (10 digits):</label>
+    <input type="text" name="phone" pattern="\d{10}" required><br>
+  
+    <button type="submit">Register</button>
+    <p>Already have an account? <a href="CAhtml.html">Login here</a></p>
+  </form>
